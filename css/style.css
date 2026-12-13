@@ -1149,6 +1149,9 @@ font-size: 14px;
   color: #00FF43;
    
 }
+.normal-head a:hover {
+    color: #eb3b26;
+}
 .normal-head-logo{
     padding: 8px 2%;
 }
