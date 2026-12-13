@@ -1082,7 +1082,9 @@ font-size: 14px;
 #fixed-header.is-show {
   top: 0;
 }
-
+#fixed-header a:hover {
+    color: #eb3b26;
+}
 
 /* ナビゲーション */
 #fixed-header ul {
